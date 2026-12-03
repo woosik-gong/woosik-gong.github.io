@@ -22,5 +22,5 @@ author_profile: true
 [[Paper]](/files/Percentile_Bootstrap.pdf)
 
 **Multiple Testing with Known Effect Directions**  
-[[Paper]](/files/signMHT.pdf)<br>
+[[Paper]](/files/signMHT.pdf)
 *Honorable Mention for the Best Paper Award for IAAE 2025*
