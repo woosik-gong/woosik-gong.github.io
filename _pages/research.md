@@ -18,7 +18,7 @@ author_profile: true
 
 ## Working Papers
 
-**"Testing Mediation Effects: A Theoretical Case for Bootstrap Percentile Confidence Interval**  
+**Testing Mediation Effects: A Theoretical Case for Bootstrap Percentile Confidence Interval**  
 [[Paper]](/files/Percentile_Bootstrap.pdf)
 
 **Multiple Testing with Known Effect Directions**  
