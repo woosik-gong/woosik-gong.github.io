@@ -13,7 +13,7 @@ author_profile: true
 [Code](https://github.com/woosik-gong/DPTR_bootstrap/tree/main)
 
 **Commands for full-vector and subvector inference in moment-inequality models**  
-*The Stata Journal*. with Xiaoxia Shi and Gregory Cox 
+*The Stata Journal*. 2026. with Xiaoxia Shi and Gregory Cox 
 [Paper](https://doi.org/10.1177/1536867X261477598)
 
 ## Working Papers
